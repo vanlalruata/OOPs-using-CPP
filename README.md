@@ -2,11 +2,11 @@
  Object Oriented Programmings using C++
 
 
-## C++ Programming for Undergraduate Students
+## C++ Programming for Undergraduate and Post Graduate Students
 
 ## Designed by Dr. Vanlalruata Hnamte
 
-Welcome to the C++ Programming Repository, a collection of beginner to advanced C++ programs tailored for undergraduate students. These programs cover fundamental and advanced concepts, including object-oriented programming (OOP), templates, STL, encryption, multi-threading, and GUI development with Qt.
+Welcome to the C++ Programming Repository, a collection of beginner to advanced C++ programs tailored for undergraduate and post graduate students. These programs cover fundamental and advanced concepts, including object-oriented programming (OOP), templates, STL, encryption, multi-threading, and GUI development with Qt.
 
 # Features & Topics Covered
 ## Beginner Programs
